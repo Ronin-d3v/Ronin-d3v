@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/ronin-banner.svg" alt="Ronin banner" width="800">
+  <img src="assets/ronin-banner.svg" alt="Animated Ronin banner" width="800">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,+I%27m+Ronin%3BWelcome+to+my+profile%3BPath+of+the+coder&font=Fira+Code&size=22&color=E6EDF3&background=00000000&center=true&multiline=true" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -20,10 +24,10 @@ Hi, I'm Ronin — a developer walking the path between code and creativity.
 - Go
 - TypeScript
 
-## 🌸 Now
+## 🌸 Philosophy
 
-Building things with purpose and precision.
+> Code with discipline. Create with freedom. 浪人
 
 ## 🤝 Connect
 
-Find me on GitHub or open an issue.
+Find me on [GitHub](https://github.com/Ronin-d3v) or open an issue.
