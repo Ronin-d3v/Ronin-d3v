@@ -1,15 +1,11 @@
 <p align="center">
-  <img src="assets/ronin-banner.svg" alt="Anna — Berlin, WASM and Rust" width="800">
+  <img src="assets/ronin-banner.svg" alt="Anna — alignWASM and Rust" width="800">
 </p>
 
 <p align="center">
   <img src="assets/wave-banner.svg" alt="Animated wave" width="800">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to_work-Backend-9F1239?style=for-the-badge" alt="Open to work">
-  <a href="https://t.me/realkiml"><img src="assets/icons/telegram.svg" alt="Telegram" width="28"> @realkiml</a>
-</p>
 
 ## Hello
 
@@ -66,8 +62,3 @@ Now: building a game
   <img src="assets/stats.svg" alt="GitHub stats">
 </p>
 
-## Connect
-
-<p align="center">
-  <a href="https://t.me/realkiml"><img src="assets/icons/telegram.svg" alt="Telegram" width="28"> @realkiml</a>
-</p>
