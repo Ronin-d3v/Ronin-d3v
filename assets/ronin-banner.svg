@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ronin</title>
+  <desc id="desc">Japanese ronin inspired banner</desc>
+  <rect width="800" height="240" fill="#0d1117"/>
+  <circle cx="400" cy="105" r="72" fill="#bc4749"/>
+  <g fill="#0d1117">
+    <path d="M330 70h140v12H330z"/>
+    <path d="M345 82h110v10H345z"/>
+    <path d="M355 92h12v70h-12z"/>
+    <path d="M433 92h12v70h-12z"/>
+    <path d="M370 112h60v10h-60z"/>
+  </g>
+  <path d="M300 160L500 50" stroke="#e6edf3" stroke-width="6" stroke-linecap="round"/>
+  <path d="M292 168l16-8" stroke="#f4a7b9" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#f4a7b9">
+    <ellipse cx="250" cy="60" rx="6" ry="3" transform="rotate(25 250 60)"/>
+    <ellipse cx="540" cy="90" rx="6" ry="3" transform="rotate(-20 540 90)"/>
+    <ellipse cx="290" cy="150" rx="6" ry="3" transform="rotate(40 290 150)"/>
+    <ellipse cx="520" cy="160" rx="6" ry="3" transform="rotate(-35 520 160)"/>
+  </g>
+  <text x="400" y="205" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="36" font-weight="bold" letter-spacing="8">RONIN</text>
+  <text x="400" y="228" text-anchor="middle" fill="#f4a7b9" font-family="monospace" font-size="16">浪人 · path of the coder</text>
+</svg>
