@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" role="img" aria-labelledby="title desc">
+  <title id="title">Animated wave</title>
+  <desc id="desc">Subtle animated wave lines</desc>
+  <rect width="800" height="80" fill="#0d1117"/>
+  <g fill="none" stroke="#9f1239" stroke-width="2">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;24 0;0 0" dur="6s" repeatCount="indefinite"/>
+      <path d="M-40 40 Q60 20 160 40 T360 40 T560 40 T760 40 T960 40"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#e5e7eb" stroke-opacity="0.18" stroke-width="1">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-18 0;0 0" dur="8s" repeatCount="indefinite"/>
+      <path d="M-40 52 Q60 32 160 52 T360 52 T560 52 T760 52 T960 52"/>
+    </g>
+  </g>
+</svg>

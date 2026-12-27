@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" role="img" aria-labelledby="title desc">
-  <title id="title">Ronin — backend developer</title>
-  <desc id="desc">Dark samurai inspired banner with a red sun, torii gate, and falling cherry petals</desc>
+  <title id="title">Anna — Berlin</title>
+  <desc id="desc">Dark Japanese inspired banner for Anna, a backend developer building with WASM and Rust</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#111418"/>
@@ -22,12 +22,12 @@
     <path d="M435 80h10v72h-10z"/>
     <path d="M370 104h60v8h-60z"/>
   </g>
-  <g stroke="#e5e7eb" stroke-opacity="0.08" fill="none">
-    <path d="M80 180h640">
-      <animate attributeName="stroke-opacity" values="0.04;0.12;0.04" dur="10s" repeatCount="indefinite"/>
+  <g fill="none" stroke="#e5e7eb" stroke-opacity="0.12">
+    <path d="M80 180 Q160 160 240 180 T400 180 T560 180 T720 180">
+      <animate attributeName="stroke-opacity" values="0.06;0.18;0.06" dur="10s" repeatCount="indefinite"/>
     </path>
-    <path d="M140 196h520">
-      <animate attributeName="stroke-opacity" values="0.08;0.03;0.08" dur="12s" repeatCount="indefinite"/>
+    <path d="M120 196 Q200 176 280 196 T440 196 T600 196 T760 196">
+      <animate attributeName="stroke-opacity" values="0.12;0.04;0.12" dur="12s" repeatCount="indefinite"/>
     </path>
   </g>
   <g fill="#f4a7b9">
@@ -43,19 +43,7 @@
         <animate attributeName="opacity" values="0;0.8;0.8;0" dur="15s" begin="3s" repeatCount="indefinite"/>
       </ellipse>
     </g>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 -30;0 210" dur="13s" begin="6s" repeatCount="indefinite"/>
-      <ellipse cx="300" cy="30" rx="5" ry="2.5" transform="rotate(40 300 30)">
-        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="13s" begin="6s" repeatCount="indefinite"/>
-      </ellipse>
-    </g>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 -30;0 210" dur="16s" begin="1s" repeatCount="indefinite"/>
-      <ellipse cx="520" cy="30" rx="5" ry="2.5" transform="rotate(-35 520 30)">
-        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="16s" begin="1s" repeatCount="indefinite"/>
-      </ellipse>
-    </g>
   </g>
-  <text x="400" y="214" text-anchor="middle" fill="#e5e7eb" font-family="monospace" font-size="34" font-weight="bold" letter-spacing="10">RONIN</text>
-  <text x="400" y="240" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="14" letter-spacing="2">浪人 · BACKEND DEVELOPER</text>
+  <text x="400" y="214" text-anchor="middle" fill="#e5e7eb" font-family="monospace" font-size="34" font-weight="bold" letter-spacing="10">ANNA</text>
+  <text x="400" y="240" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="14" letter-spacing="2">ベルリン · WASM / RUST</text>
 </svg>

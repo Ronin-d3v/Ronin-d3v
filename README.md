@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/ronin-banner.svg" alt="Ronin — backend developer" width="800">
+  <img src="assets/ronin-banner.svg" alt="Anna — Berlin, WASM and Rust" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/wave-banner.svg" alt="Animated wave" width="800">
 </p>
 
 <p align="center">
@@ -7,23 +11,22 @@
   <img src="https://img.shields.io/badge/Telegram-@realkiml-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
 </p>
 
-## About
+## Hello
 
-Backend developer focused on reliable services, clean architecture, and pragmatic problem solving.
-Open to backend roles.
+I'm Anna, a backend developer from Berlin. I like Japanese aesthetics and clean code, open source, and programmer culture.
+
+## Now
+
+Building a game on WASM + Rust.
 
 ## Stack
 
-- Rust
-- Python
-- Go
-- TypeScript
+Rust · Python · Go · TypeScript · WASM
 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ronin-d3v&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=E5E7EB&icon_color=9F1239" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronin-d3v&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=E5E7EB" alt="Top languages">
+  <img src="assets/stats.svg" alt="GitHub stats">
 </p>
 
 ## Connect
