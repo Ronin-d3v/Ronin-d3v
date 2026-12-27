@@ -1,33 +1,31 @@
 <p align="center">
-  <img src="assets/ronin-banner.svg" alt="Animated Ronin banner" width="800">
+  <img src="assets/ronin-banner.svg" alt="Ronin — backend developer" width="800">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,+I%27m+Ronin%3BWelcome+to+my+profile%3BPath+of+the+coder&font=Fira+Code&size=22&color=E6EDF3&background=00000000&center=true&multiline=true" alt="Typing SVG">
+  <img src="https://img.shields.io/badge/Open_to_work-Backend-9F1239?style=for-the-badge" alt="Open to work">
+  <img src="https://img.shields.io/badge/Telegram-@realkiml-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-</p>
+## About
 
-## 🗡️ About
+Backend developer focused on reliable services, clean architecture, and pragmatic problem solving.
+Open to backend roles.
 
-Hi, I'm Ronin — a developer walking the path between code and creativity.
-
-## 🧠 Stack
+## Stack
 
 - Rust
 - Python
 - Go
 - TypeScript
 
-## 🌸 Philosophy
+## GitHub Stats
 
-> Code with discipline. Create with freedom. 浪人
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ronin-d3v&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=E5E7EB&icon_color=9F1239" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronin-d3v&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=E5E7EB" alt="Top languages">
+</p>
 
-## 🤝 Connect
+## Connect
 
-Find me on [GitHub](https://github.com/Ronin-d3v) or open an issue.
+Telegram: [@realkiml](https://t.me/realkiml)
